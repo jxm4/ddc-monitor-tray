@@ -14,6 +14,11 @@
   <img alt=".NET Framework" src="https://img.shields.io/badge/.NET%20Framework-4.7.2%2B-512BD4">
   <img alt="Language" src="https://img.shields.io/badge/language-C%23-239120">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-A50034">
+  <a href="https://github.com/jxm4/ddc-monitor-tray/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/jxm4/ddc-monitor-tray?color=A50034"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/jxm4/ddc-monitor-tray/releases/latest"><b>⬇ Download the latest release</b></a>
 </p>
 
 <p align="center">
@@ -56,7 +61,12 @@ Windows has a built-in API for it, so a ~26 KB tray app is all you need.
 - Windows 10 or 11 (.NET Framework 4.7.2+ is built in)
 - An **external** monitor with **DDC/CI enabled** in its on-screen menu (usually on by default)
 
-### Build
+### Download
+
+Grab `DDC-Monitor-Tray-<version>-win.zip` from the [latest release](https://github.com/jxm4/ddc-monitor-tray/releases/latest), unzip it anywhere, and run `LGMonitorTray.exe`.
+The exe is unsigned, so SmartScreen may warn the first time: click **More info → Run anyway**, or build it yourself (below).
+
+### Build from source
 
 There is no Visual Studio or SDK to install. Windows already includes the C# compiler.
 
@@ -140,7 +150,6 @@ ddc-monitor-tray/
 - [ ] Multi-monitor picker
 - [ ] Global hotkeys for brightness and volume
 - [ ] Input source switching (VCP `0x60`)
-- [ ] Prebuilt release binaries
 
 ## Contributing
 
